@@ -18,8 +18,11 @@ The **`OOC_calibrateMonitor.m`** script demonstrates how to use a **`@PR650dev`*
 Begin by connecting the radiometer to the host computer via a USB cable. In Matlab's command window type
 **`OOC_calibrateMonitor`**. If your radiometer device is detected you will see something like this:
 > Ports found:
+
 > [1]: cu.KeySerial1
+
 > Will attempt to open /dev/cu.KeySerial1.
+
 > Established communication during attempt 1.
 
 If the device is not detected, you will see something like this in red.
