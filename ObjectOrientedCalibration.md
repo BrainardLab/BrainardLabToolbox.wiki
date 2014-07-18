@@ -61,8 +61,8 @@ The third figure group contains assessments of the effects of a background stimu
  
 ![Linearity checks figure group](https://github.com/DavidBrainard/BrainardLabToolbox/blob/master/OOCalibrationToolbox/WikiFigures/BackgroundEffects.png)
 
+### Saving figures
 
-============
+You can save each displayed figure by pressing the corresponding Export button, located in the lower-left corner. A PNG version of the displayed figure will be saved in the directory under the directory of the imported calibration file. The exact location of the file will be shown in a message box that pops-up after the figure is saved. An example exported figure is shown below.
 
-In each panel
 ![test image](https://github.com/DavidBrainard/BrainardLabToolbox/blob/master/OOCalibrationToolbox/WikiFigures/Primary%20SPDs.png)
