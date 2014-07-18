@@ -3,7 +3,7 @@
 ## Measurement
 
 ## Analysis
-To analyze a calibration file, you may use the **`OOC_analyzeCal`** script
+To analyze a calibration file, type **`OOC_analyzeCal`** in Matlab's command window.
 
 You will be prompted to enter a calibration file. A default calibration file `ViewSonicProbe` is shown between the square brackets. For illustration purposes, select this file by hitting enter. Otherwise, enter a different calibration file. 
 
