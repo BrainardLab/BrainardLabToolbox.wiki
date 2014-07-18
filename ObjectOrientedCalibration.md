@@ -1,8 +1,8 @@
 # Object-Oriented Calibration
 
-## Measurement
+## A. Measurement
 
-## Analysis
+## B. Analysis
 To analyze a calibration file, type **`OOC_analyzeCal`** in Matlab's command window.
 
 You will be prompted to enter a calibration file. A default calibration file will be shown between the square brackets. For illustration purposes, hit enter to select this default file. Otherwise, enter a different calibration file. 
@@ -61,4 +61,8 @@ The third figure group contains assessments of the effects of a background stimu
  
 ![Linearity checks figure group](https://github.com/DavidBrainard/BrainardLabToolbox/blob/master/OOCalibrationToolbox/WikiFigures/BackgroundEffects.png)
 
+
+***
+
+In each panel
 ![test image](https://github.com/DavidBrainard/BrainardLabToolbox/blob/master/OOCalibrationToolbox/WikiFigures/Primary%20SPDs.png)
