@@ -20,10 +20,10 @@ Begin by connecting the radiometer to the host computer via a USB cable. In Matl
 > No devices found. Make sure that your radiometer is plugged in.
 
 If your radiometer device is detected you will see something like this:
-``> Ports found:``
-``> [1]: cu.KeySerial1``
-``> Will attempt to open /dev/cu.KeySerial1.``
-``> Established communication during attempt 1.``
+* Ports found:
+* [1]: cu.KeySerial1
+* Will attempt to open /dev/cu.KeySerial1.
+* Established communication during attempt 1.
 
 
 
