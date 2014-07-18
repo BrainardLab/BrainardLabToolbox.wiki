@@ -24,14 +24,16 @@ A calibration file may contain a number of calibrations, each corresponding to a
 
 Next, you will be prompted, whether you want to refit the data. Hit enter to continue with the data as they were fitted during the calibration phase, or enter 1 to refit the data. In the latter case, you will be prompted to enter different data fitting parameters.
 
-The analyzed data will then be displayed in three multi-panel groups of figures. The first group, labeled **Essential Data**, contains data from the basic measurements of the characterized display, arranged in a 3x3 panel configuration:
-* (1,1). gamma functions for the display's primaries 
-* spectral power distributions (SPDs) of the display's primaries
-* SPD of the ambient light
-* stability of the display's primaries SPDs at different intensity levels
-* CIE chromaticity coordinates of the display's primaries
-* stability of the CIE chromaticity coordinates at different intensity levels
-* repeatability of the measurements
+The analyzed data will then be displayed in three multi-panel groups of figures. The first group, labeled **Essential Data**, contains data from the basic measurements of the characterized display, arranged according to the following 3x3 panel configuration:
+* (1,1): Gamma functions for the display's primaries 
+* (1,2): Spectral power distributions (SPDs) of the display's primaries
+* (1,3): SPD of the ambient light
+* (2,1): Stability of the SPD of the display's red primary at different intensity levels
+* (2,2): Stability of the SPD of the display's green primary at different intensity levels
+* (2,3): Stability of the SPD of the display's blue primary at different intensity levels
+* (3,1): CIE chromaticity coordinates of the display's primaries
+* (3,2): Stability of the CIE chromaticity coordinates at different intensity levels
+* (3,3): Repeatability of the measurements
  
 ### Essential Data group
 ![Essential Data GroupFigure](https://github.com/DavidBrainard/BrainardLabToolbox/blob/master/OOCalibrationToolbox/WikiFigures/EssentialData.png)
