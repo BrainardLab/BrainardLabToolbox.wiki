@@ -1,3 +1,5 @@
+## Software Installation
+
 **A. Download and install xCode**
 
 * If you are running Lion (10.7.xx) or Mountain Lion (10.8.xx) download xCode 4.6.3
