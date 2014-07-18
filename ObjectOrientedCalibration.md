@@ -25,7 +25,7 @@ A calibration file may contain a number of calibrations, each corresponding to a
 Next, you will be prompted, whether you want to refit the data. Hit enter to continue with the data as they were fitted during the calibration phase, or enter 1 to refit the data. In the latter case, you will be prompted to enter different data fitting parameters. Next, the calibration data will are displayed in three multi-panel figure groups. 
 
 ### Essential data figure group
-The first group, labeled **Essential Data**, contains data from the basic measurements of the characterized display, arranged according to the following 3x3 panel configuration:
+The first figure group contains a basic characterization of the examined display. Data are displayed according to the following 3x3 panel configuration:
 * (1,1): Gamma functions for the display's primaries 
 * (1,2): Spectral power distributions (SPDs) of the display's primaries
 * (1,3): SPD of the ambient light
@@ -36,7 +36,17 @@ The first group, labeled **Essential Data**, contains data from the basic measur
 * (3,2): Stability of the CIE chromaticity coordinates at different intensity levels
 * (3,3): Repeatability of the measurements
  
-![Essential Data GroupFigure](https://github.com/DavidBrainard/BrainardLabToolbox/blob/master/OOCalibrationToolbox/WikiFigures/EssentialData.png)
+![Essential data figure group](https://github.com/DavidBrainard/BrainardLabToolbox/blob/master/OOCalibrationToolbox/WikiFigures/EssentialData.png)
 
+### Linearity checks figure group
+The second figure group contains assessments of linearity of summation of the primaries in the examined display. Data are displayed according to the following 3x2 panel configuration:
+* (1,1): Correspondence between nominal and measured xy (chromaticity) and Y (luminance) for the set of examinedRGB stimuli
+* (1,2): Deviation b/n measured & nominal xyY values, as a function of the nominal Y value for the set of examined RGB stimuli
+* (2,1): Comparison of measured and predicted SPDs for the RGB = (1.0 1.0 1.0) stimulus
+* (2,2): Comparison of measured and predicted SPDs for the RGB = (.75 .75 .75) stimulus
+* (3,1): Comparison of measured and predicted SPDs for the RGB = (.50 .50 .50) stimulus
+* (3,2): Comparison of measured and predicted SPDs for the RGB = (.25 .25 .25) stimulus
+ 
+![Essential data figure group](https://github.com/DavidBrainard/BrainardLabToolbox/blob/master/OOCalibrationToolbox/WikiFigures/EssentialData.png)
 
 ![test image](https://github.com/DavidBrainard/BrainardLabToolbox/blob/master/OOCalibrationToolbox/WikiFigures/Primary%20SPDs.png)
