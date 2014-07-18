@@ -2,8 +2,8 @@
 
 **A. Download and install xCode**
 
-If you are running Lion (10.7.xx) or Mountain Lion (10.8.xx) download xCode 4.6.3:
-If you are running Mavericks (10.9.xx) download xCode 5.1.1 :
+* If you are running Lion (10.7.xx) or Mountain Lion (10.8.xx) download xCode 4.6.3:
+* If you are running Mavericks (10.9.xx) download xCode 5.1.1 :
 
 To download xCode go to https://developer.apple.com/downloads/index.action?name=Xcode . If you are not an Apple Developer (same on you), you can register here. Then sign in, and search for the required xCode version.
 
