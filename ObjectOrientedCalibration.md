@@ -1,10 +1,14 @@
 # Object-Oriented Calibration
 
-The `OOCalibrationToolbox` is a collection of Matlab classes and executive scripts for measuring and analyzing radiometric data from different display systems (such as LCD panels) using different measurement devices (such as the PR-650 spectro-radiometer). The code is developed using object-oriented ideas.
+The `OOCalibrationToolbox` is a collection of Matlab classes and executive scripts for measuring and analyzing radiometric data from different display systems (such as LCD panels) using different measurement devices (such as the PR-650 spectro-radiometer). The code is developed using object-oriented principles.
 
-## A. Measurement
+## A. Conducting a calibration
+The calibration code consists of two abstract classes.
+1. the **`@Radiometer`** class, which defines the basic behavior of an object that interfaces with radiometric measurement device
+2. the **`@Calibrator`** class, which defines the basic behavior of a object that interfaces with a display system using calls to a rendering library
 
-## B. Analysis
+
+## B. Analyzing calibration files
 Data analysis is handled by the **`@CalibratorAnalyzer`** class. The **`OOC_analyzeCal.m`** script demonstrates how to instantiate a @CalibratorAnalyzer object to analyze a calibration file.
 
 In Matlab's command window type **`OOC_analyzeCal`**. You will be prompted to enter a calibration file. A default calibration file will be shown between the square brackets. For illustration purposes, hit enter to select this default file. Otherwise, enter a different calibration file. 
