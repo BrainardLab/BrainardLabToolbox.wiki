@@ -59,6 +59,6 @@ The third figure group contains assessments of the effects of a background stimu
 * (3,1): SPDs of an RGB = (0.0 0.0 0.5) center stimulus obtained with different background RGB stimuli (background RGB values shown in the legend)
 * (3,2): SPDs of an RGB = (0.0 0.0 0.0) center stimulus obtained with different background RGB stimuli (background RGB values shown in the legend)
  
-![Linearity checks figure group](https://github.com/DavidBrainard/BrainardLabToolbox/blob/master/OOCalibrationToolbox/WikiFigures/LinearityChecks.png)
+![Linearity checks figure group](https://github.com/DavidBrainard/BrainardLabToolbox/blob/master/OOCalibrationToolbox/WikiFigures/BackgroundEffects.png)
 
 ![test image](https://github.com/DavidBrainard/BrainardLabToolbox/blob/master/OOCalibrationToolbox/WikiFigures/Primary%20SPDs.png)
