@@ -5,4 +5,5 @@ The routines we wrote are provided under the MIT license.  In cases where we hav
 
 ==============
 # Documentation
+- Software Installation: https://github.com/DavidBrainard/BrainardLabToolbox/wiki/SoftwareInstallation
 - Object-Oriented calibration: https://github.com/DavidBrainard/BrainardLabToolbox/wiki/ObjectOrientedCalibration
