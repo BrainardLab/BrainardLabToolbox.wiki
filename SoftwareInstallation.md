@@ -25,6 +25,8 @@ details to follow
 
 details to follow
 
+=======
 
 **E. Download and Install MacPorts **
+
 sudo port install ghostscript (for saving figures) 
