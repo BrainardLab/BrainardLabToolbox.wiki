@@ -5,4 +5,4 @@ The routines we wrote are provided under the MIT license.  In cases where we hav
 
 ==============
 # Documentation
-- Diagram: https://github.com/DavidBrainard/BrainardLabToolbox/wiki/Object-Oriented_Calibration
+- Object-Oriented calibration: https://github.com/DavidBrainard/BrainardLabToolbox/wiki/ObjectOrientedCalibration
