@@ -4,8 +4,8 @@ The `OOCalibrationToolbox` is a collection of Matlab classes and executive scrip
 
 ## A. Conducting a calibration
 The calibration code consists of two abstract classes.
-* 1. the **`@Radiometer`** class, which defines the basic behavior of an object that interfaces with radiometric measurement device
-* 2. the **`@Calibrator`** class, which defines the basic behavior of a object that interfaces with a display system using calls to a rendering library
+* the **`@Radiometer`** class, which defines the basic behavior of an object that interfaces with radiometric measurement device
+* the **`@Calibrator`** class, which defines the basic behavior of a object that interfaces with a display system using calls to a rendering library
 
 
 ## B. Analyzing calibration files
