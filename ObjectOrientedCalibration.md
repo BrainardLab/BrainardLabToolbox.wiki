@@ -47,6 +47,6 @@ The second figure group contains assessments of linearity of summation of the pr
 * (3,1): Comparison of measured and predicted SPDs for the RGB = (.50 .50 .50) stimulus
 * (3,2): Comparison of measured and predicted SPDs for the RGB = (.25 .25 .25) stimulus
  
-![Essential data figure group](https://github.com/DavidBrainard/BrainardLabToolbox/blob/master/OOCalibrationToolbox/WikiFigures/EssentialData.png)
+![Linearity checks figure group](https://github.com/DavidBrainard/BrainardLabToolbox/blob/master/OOCalibrationToolbox/WikiFigures/LinearityChecks.png)
 
 ![test image](https://github.com/DavidBrainard/BrainardLabToolbox/blob/master/OOCalibrationToolbox/WikiFigures/Primary%20SPDs.png)
