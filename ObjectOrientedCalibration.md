@@ -22,9 +22,10 @@ A calibration file may contain a number of calibrations, each corresponding to a
 >   * Calibrated device has 3 primaries
 >   * Gamma fit type crtPolyLinear
 
-Next, you will be prompted, whether you want to refit the data. Hit enter to continue with the data as they were fitted during the calibration phase, or enter 1 to refit the data. In the latter case, you will be prompted to enter different data fitting parameters.
+Next, you will be prompted, whether you want to refit the data. Hit enter to continue with the data as they were fitted during the calibration phase, or enter 1 to refit the data. In the latter case, you will be prompted to enter different data fitting parameters. Next, the calibration data will are displayed in three multi-panel figure groups. 
 
-The analyzed data will then be displayed in three multi-panel groups of figures. The first group, labeled **Essential Data**, contains data from the basic measurements of the characterized display, arranged according to the following 3x3 panel configuration:
+### Essential data figure group
+The first group, labeled **Essential Data**, contains data from the basic measurements of the characterized display, arranged according to the following 3x3 panel configuration:
 * (1,1): Gamma functions for the display's primaries 
 * (1,2): Spectral power distributions (SPDs) of the display's primaries
 * (1,3): SPD of the ambient light
@@ -35,7 +36,6 @@ The analyzed data will then be displayed in three multi-panel groups of figures.
 * (3,2): Stability of the CIE chromaticity coordinates at different intensity levels
 * (3,3): Repeatability of the measurements
  
-### Essential Data group
 ![Essential Data GroupFigure](https://github.com/DavidBrainard/BrainardLabToolbox/blob/master/OOCalibrationToolbox/WikiFigures/EssentialData.png)
 
 
