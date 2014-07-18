@@ -21,7 +21,7 @@ details to follow
 
 ========
 
-**D. Recompiling the mgl library for your system.**
+**D. Recompile the mgl library for your system.**
 
 details to follow
 
