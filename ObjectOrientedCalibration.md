@@ -62,7 +62,7 @@ The third figure group contains assessments of the effects of a background stimu
 ![Linearity checks figure group](https://github.com/DavidBrainard/BrainardLabToolbox/blob/master/OOCalibrationToolbox/WikiFigures/BackgroundEffects.png)
 
 
-***
+============
 
 In each panel
 ![test image](https://github.com/DavidBrainard/BrainardLabToolbox/blob/master/OOCalibrationToolbox/WikiFigures/Primary%20SPDs.png)
