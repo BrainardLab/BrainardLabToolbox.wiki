@@ -24,8 +24,8 @@ A calibration file may contain a number of calibrations, each corresponding to a
 
 Next, you will be prompted, whether you want to refit the data. Hit enter to continue with the data as they were fitted during the calibration phase, or enter 1 to refit the data. In the latter case, you will be prompted to enter different data fitting parameters.
 
-The analyzed data will then be displayed in three multi-panel groups of figures. The first group, labeled **Essential Data**, contains data from the basic measurements of the characterized display:
-* gamma functions for the display's primaries 
+The analyzed data will then be displayed in three multi-panel groups of figures. The first group, labeled **Essential Data**, contains data from the basic measurements of the characterized display, arranged in a 3x3 panel configuration:
+* (1,1). gamma functions for the display's primaries 
 * spectral power distributions (SPDs) of the display's primaries
 * SPD of the ambient light
 * stability of the display's primaries SPDs at different intensity levels
