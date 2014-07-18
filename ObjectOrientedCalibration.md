@@ -24,7 +24,9 @@ A calibration file may contain a number of calibrations, each corresponding to a
 
 Next, you will be prompted, whether you want to refit the data. Hit enter to continue with the data as they were fitted during the calibration phase, or enter 1 to refit the data. In the latter case, you will be prompted to enter different data fitting parameters. Next, the calibration data will are displayed in three multi-panel figure groups. 
 
+========
 **1. Essential data figure group**
+
 The first figure group contains a basic characterization of the examined display. Data are displayed according to the following 3x3 panel configuration:
 * (1,1): Gamma functions for the display's primaries 
 * (1,2): Spectral power distributions (SPDs) of the display's primaries
@@ -38,7 +40,9 @@ The first figure group contains a basic characterization of the examined display
  
 ![Essential data figure group](https://github.com/DavidBrainard/BrainardLabToolbox/blob/master/OOCalibrationToolbox/WikiFigures/EssentialData.png)
 
+========
 **2. Linearity checks figure group**
+
 The second figure group contains assessments of linearity of summation of the primaries in the examined display. Data are displayed according to the following 3x2 panel configuration:
 * (1,1): Correspondence between nominal and measured xy (chromaticity) and Y (luminance) for the set of examinedRGB stimuli
 * (1,2): Deviation b/n measured & nominal xyY values, as a function of the nominal Y value for the set of examined RGB stimuli
@@ -49,8 +53,9 @@ The second figure group contains assessments of linearity of summation of the pr
  
 ![Linearity checks figure group](https://github.com/DavidBrainard/BrainardLabToolbox/blob/master/OOCalibrationToolbox/WikiFigures/LinearityChecks.png)
 
-
+========
 **3. Background effects figure group**
+
 The third figure group contains assessments of the effects of a background stimulus on the spectral composition of a centrally located stimulus. Data are displayed according to the following 3x2 panel configuration:
 * (1,1): SPDs of an RGB = (1.0 1.0 1.0) center stimulus obtained with different background RGB stimuli (background RGB values shown in the legend)
 * (1,2): SPDs of an RGB = (0.5 0.5 0.5) center stimulus obtained with different background RGB stimuli (background RGB values shown in the legend)
