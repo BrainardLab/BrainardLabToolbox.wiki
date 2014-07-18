@@ -2,19 +2,20 @@
 
 ## A. Overview and code organization
 
-The `OOCalibrationToolbox` is a collection of Matlab classes and executive scripts for measuring and analyzing radiometric data from different display systems (such as an LCD panel driven by an MGL-based rendering system) using different measurement devices (such as the PR-650 spectro-radiometer). The code is developed using object-oriented principles.
+The `OOCalibrationToolbox` is a collection of Matlab classes and executive scripts for measuring and analyzing radiometric data from different display systems (such as an LCD panel driven by the MGL-graphics library) obtained using different measurement devices (such as the PR-650 spectro-radiometer). 
 
-The calibration code consists of two abstract classes.
+The measurement code consists of two abstract classes.
 * the **`@Radiometer`** class, which defines the basic behavior of an object that interfaces with radiometric measurement device
 * the **`@Calibrator`** class, which defines the basic behavior of a object that interfaces with a display system using calls to a rendering library
 
-A calibration procedures conducted using a specific device, e.g. the PR-650 spectro-radiometer, and a specific rendering library, e.g., the MGL library, is conducted using the **`@PR650dev`** subclass, which is derived from the **`@Radiometer`** class,  and the **`@MGLCalibrator`** subclass, which is derived from **`@Calibrator`** class.
-These subclasses, inherit their basic functionality from the parent classes, and have additional functionality, specific to the actual device or rendering system they are interfacing with.
+To program a calibration procedure using a specific device, e.g., the PR-650 spectro-radiometer, and a specific rendering library, e.g., the MGL graphics library, we use the **`@PR650dev`** subclass, which is derived from the **`@Radiometer`** class,  and the **`@MGLCalibrator`** subclass, which is derived from **`@Calibrator`** class.
+These subclasses, inherit their basic functionality from their parent classes, and have additional functionality, specific to the PR650 spectra-radiometer and the MGL graphics library, specifically.
 
 ## B. Conducting a calibration
+The **`OOC_calibrateMonitor.m`** script demonstrates how to use a **`@PR650dev`** object and an **`@MGLcalibrator`** object to conduct a calibration protocol.
 
 ## C. Analyzing calibration files
-Data analysis is handled by the **`@CalibratorAnalyzer`** class. The **`OOC_analyzeCal.m`** script demonstrates how to instantiate a @CalibratorAnalyzer object to analyze a calibration file.
+Data analysis is handled by the **`@CalibratorAnalyzer`** class. The **`OOC_analyzeCal.m`** script demonstrates how to use a @CalibratorAnalyzer object to analyze a calibration file.
 
 In Matlab's command window type **`OOC_analyzeCal`**. You will be prompted to enter a calibration file. A default calibration file will be shown between the square brackets. For illustration purposes, hit enter to select this default file. Otherwise, enter a different calibration file. 
 
