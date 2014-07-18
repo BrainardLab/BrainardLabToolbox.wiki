@@ -2,7 +2,7 @@
 
 ## A. Overview and code organization
 
-The `OOCalibrationToolbox` is a collection of Matlab classes and executive scripts for measuring and analyzing radiometric data from different display systems (such as LCD panels) using different measurement devices (such as the PR-650 spectro-radiometer). The code is developed using object-oriented principles.
+The `OOCalibrationToolbox` is a collection of Matlab classes and executive scripts for measuring and analyzing radiometric data from different display systems (such as an LCD panel driven by an MGL-based rendering system) using different measurement devices (such as the PR-650 spectro-radiometer). The code is developed using object-oriented principles.
 
 The calibration code consists of two abstract classes.
 * the **`@Radiometer`** class, which defines the basic behavior of an object that interfaces with radiometric measurement device
