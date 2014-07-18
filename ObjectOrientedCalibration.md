@@ -28,7 +28,7 @@ If your radiometer device is detected you will see something like this:
 * Established communication during attempt 1.
 
 Next, you will be prompted to enter your name and email (for notification of when the procedure is finished).
-After this stage, the script will go in auto-pilot mode and conduct the specified calibration procedure.
+After this stage, the script will go in auto-pilot mode and conduct the calibration procedure, as specified by the various options set in the **`OOC_calibrateMonitor.m`** script.
 
 
 ## C. Analyzing calibration files
