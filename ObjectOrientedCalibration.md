@@ -26,4 +26,6 @@ Next, you will be prompted, whether you want to refit the data. Hit enter to con
 
 The analyzed data will then be displayed in three groups of figures. These are shown below.
 
+![Essential Data GroupFigure](https://github.com/DavidBrainard/BrainardLabToolbox/blob/master/OOCalibrationToolbox/WikiFigures/EssentialData.png)
+
 ![test image](https://github.com/DavidBrainard/BrainardLabToolbox/blob/master/OOCalibrationToolbox/WikiFigures/Primary%20SPDs.png)
