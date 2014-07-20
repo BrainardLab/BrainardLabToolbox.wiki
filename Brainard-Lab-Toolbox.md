@@ -6,10 +6,7 @@ The routines we wrote are provided under the MIT license.  In cases where we hav
 ==============
 # Updates
 | | |
-| --- | --- |
 | July 20, 2014. | Classes-Dev imported from the SVN server as Classes |
-
-July 20, 2014. Classes-Dev imported from the SVN server as Classes
 
 ==============
 # Documentation
