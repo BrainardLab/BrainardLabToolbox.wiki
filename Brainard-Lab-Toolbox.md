@@ -13,6 +13,5 @@ The routines we wrote are provided under the MIT license.  In cases where we hav
 ### Documentation
 | | |
 | --- | --- |
-| https://github.com/DavidBrainard/BrainardLabToolbox/wiki/SoftwareInstallation | Software Installation |
 | [[SoftwareInstallation]] | Software Installation |
-| https://github.com/DavidBrainard/BrainardLabToolbox/wiki/ObjectOrientedCalibration | Object-Oriented calibration |
+| [[ObjectOrientedCalibration]] | Object-Oriented calibration |
