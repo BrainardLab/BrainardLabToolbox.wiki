@@ -13,5 +13,5 @@ The routines we wrote are provided under the MIT license.  In cases where we hav
 ### Documentation
 | | |
 | --- | --- |
-| [[SoftwareInstallation]] | Software Installation |
-| [[ObjectOrientedCalibration]] | Object-Oriented calibration |
+| [[SoftwareInstallation]] | Notes on how to install our software on machines running Mac OSX |
+| [[ObjectOrientedCalibration]] | Notes on how to calibrate a display device using our new object-oriented calibration code|
