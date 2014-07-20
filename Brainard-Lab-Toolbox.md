@@ -4,6 +4,10 @@ This is the gitHub repository for the Brainard Lab's Matlab toolbox.  This is a 
 The routines we wrote are provided under the MIT license.  In cases where we have obtained routines elsewhere, we have tried to include the original license file and terms of use.  If you detect routines where we failed to do that and you know what we should put, please let us know.
 
 ==============
+# Updates
+July 20, 2014. Classes-Dev imported from the SVN server as Classes
+
+==============
 # Documentation
 - Software Installation: https://github.com/DavidBrainard/BrainardLabToolbox/wiki/SoftwareInstallation
 - Object-Oriented calibration: https://github.com/DavidBrainard/BrainardLabToolbox/wiki/ObjectOrientedCalibration
