@@ -11,7 +11,11 @@ To download xCode go to https://developer.apple.com/downloads/index.action?name=
 
 **B. Download and install subversion, Versions.app, Tower.app**
 
-Download svn 1.7.10
+1. Download Subversion v.1.7.x
+
+Different versions of SVN can be downloaded from the following site: http://www.wandisco.com/subversion/download/archive#osx. Go there and select the appropriate (for your OSX version) Subversion-1.7.10 - Client Only.
+
+Download it and install it.
 
 ========
 
