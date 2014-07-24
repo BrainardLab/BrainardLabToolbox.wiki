@@ -1,6 +1,10 @@
 ## Software Installation
 
-The easiest way to download and deploy the various Brainard Lab Toolboxes on a Mac OSX system is to use our  installer app (see below). The recommended minimal system configuration is:
+The easiest way to download and deploy the various Brainard Lab Toolboxes on a Mac OSX system is to use our  installer app (see below). 
+
+### Requirements
+
+The recommended minimal system configuration is:
 
 * Mac OSX 10.8.xx (Mountain Lion)
 * Subversion 1.7.10+
