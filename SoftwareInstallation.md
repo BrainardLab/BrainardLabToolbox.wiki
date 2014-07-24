@@ -4,8 +4,7 @@ The easiest way to download and deploy the various Brainard Lab Toolboxes on a M
 
 * Mac OSX 10.8.xx (Mountain Lion)
 * Subversion 1.7.10+
-* xCode 4.6.3 (for 10.8.xx)
-* xCode 5.1.x (for 10.9.xx)
+* xCode 4.6.3 (for Mac OSX 10.8.xx) or xCode 5.1.x (for Mac OSX 10.9.xx)
 
 ========
 
