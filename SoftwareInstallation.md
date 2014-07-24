@@ -1,26 +1,26 @@
 ## Software Installation
 
-The easiest way to download and deploy the various Brainard Lab Toolboxes on a Mac OSX system is to use our custom toolbox installer. Using **Safari**, right click [here](https://github.com/DavidBrainard/BrainardLabToolbox/tree/master/BrainardLabToolboxInstaller/BrainardLabToolboxSuiteInstaller.app) and in the pop-up menu, select 'Download Linked File'.
+The easiest way to download and deploy the various Brainard Lab Toolboxes on a Mac OSX system is to use our custom toolbox installer.
 
-
-To integrate
-
-**A. Download and install xCode**
-
-* If you are running Lion (10.7.xx) or Mountain Lion (10.8.xx) download xCode 4.6.3
-* If you are running Mavericks (10.9.xx) download xCode 5.1.1
-
-To download xCode go to https://developer.apple.com/downloads/index.action?name=Xcode . If you are not an Apple Developer (shame on you!), you can register at the above URL. Then sign in, find the appropriate xCode version (see above), download the package and install it.
+Recommended minimal system configuration:
+* Mac OSX 10.8.xx (Mountain Lion)
+* Subversion 1.7.10+
+* xCode 4.6.3 (for 10.8.xx)
+* xCode 5.1.x (for 10.9.xx)
 
 ========
 
-**B. Download and install subversion, Versions.app, Tower.app**
+**B. Obtaining the BrainardLabToolboxSuiteInstaller app **
 
-**Download Subversion v.1.7.10
+Clone https://github.com/DavidBrainard/BrainardLabToolboxSuiteInstaller.git .
 
-Different versions of SVN can be downloaded from the following site: http://www.wandisco.com/subversion/download/archive#osx. Go there and select the appropriate (for your OSX version) Subversion-1.7.10 - Client Only.
+**B. Obtaining Subversion 1.8.10+**
 
-Download it and install it.
+Different versions of SVN can be downloaded from: http://www.wandisco.com/subversion/download/archive#osx. Select the appropriate, for your OSX version, Subversion-1.7.10 or greater (Client-only version).
+
+**C. Obtaining xCode**
+
+Point your browser at https://developer.apple.com/downloads/index.action?name=Xcode . If you are not an Apple Developer (shame on you!), you can register at the above URL. Then sign in, find the appropriate xCode version (see above), download the package and install it.
 
 ========
 
