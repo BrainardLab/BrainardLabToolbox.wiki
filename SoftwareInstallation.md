@@ -10,7 +10,7 @@ Recommended minimal system configuration:
 
 ========
 
-**B. Obtaining the BrainardLabToolboxSuiteInstaller app **
+**A. Obtaining the BrainardLabToolboxSuiteInstaller app **
 
 Clone https://github.com/DavidBrainard/BrainardLabToolboxSuiteInstaller.git .
 
