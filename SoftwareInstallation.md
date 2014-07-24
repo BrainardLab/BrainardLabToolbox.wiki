@@ -1,8 +1,6 @@
 ## Software Installation
 
-The easiest way to download and deploy the various Brainard Lab Toolboxes on a Mac OSX system is to use our custom toolbox installer. 
-![installer][[https://github.com/DavidBrainard/BrainardLabToolbox/tree/master/BrainardLabToolboxInstaller/BrainardLabToolboxSuiteInstaller.app]]
-[[https://github.com/DavidBrainard/BrainardLabToolbox/tree/master/BrainardLabToolboxInstaller/BrainardLabToolboxSuiteInstaller.app]]
+The easiest way to download and deploy the various Brainard Lab Toolboxes on a Mac OSX system is to use our custom toolbox installer. Right [here](https://github.com/DavidBrainard/BrainardLabToolbox/tree/master/BrainardLabToolboxInstaller/BrainardLabToolboxSuiteInstaller.app), then select 
 
 To integrate
 
