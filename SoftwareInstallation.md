@@ -33,7 +33,7 @@ Point your browser at https://developer.apple.com/downloads/index.action?name=Xc
 
 ========
 
-### 3. Post-installation process
+### 3. Post-installation steps
 
 **A. Compile the mgl library**
 
