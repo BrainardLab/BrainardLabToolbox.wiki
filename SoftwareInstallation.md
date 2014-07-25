@@ -20,7 +20,7 @@ Different versions of SVN can be downloaded from: http://www.wandisco.com/subver
 
 **C. Obtaining the BrainardLabToolboxSuiteInstaller app**
 
-The binary of the installer app can be obtained by cloning the BrainardLabToolboxSuiteInstaller git repository at https://github.com/DavidBrainard/BrainardLabToolboxSuiteInstaller.git .
+The binary of the installer app can be obtained by cloning the BrainardLabToolboxSuiteInstaller repository at https://github.com/DavidBrainard/BrainardLabToolboxSuiteInstaller.git .
 
 
 ### 2. Installation process
