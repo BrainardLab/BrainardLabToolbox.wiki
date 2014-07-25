@@ -17,17 +17,17 @@ The **`OOC_calibrateMonitor.m`** script demonstrates how to use a **`@PR650dev`*
 
 ~~~sh
 calibratorOBJ = MGLcalibrator(...
-                            'executiveScriptName',              mfilename, ...              % name of the executive script (this file)
-                            'radiometerObj',                    radiometerOBJ, ...          % name of the radiometer object
-                            'screenToCalibrate',                2, ...                      % second display
-                            'desiredScreenSizePixel',           [1920 1080], ...            % width and height of display to be calibrated
-                            'desiredRefreshRate',               60, ...                     % refresh rate in Hz
-                            'displayPrimariesNum',              3, ...                      % i.e., R,G,B guns
-                            'displayDeviceType',                'monitor', ...  
-                            'displayDeviceName',                'NicolasViewSonic', ...     % a name for the display, could be anything
-                            'calibrationFile',                  'ViewSonicProbe', ...       % name of file on which the calibration data will be saved
-                            'comment',                          'Office ViewSonic' ...      % a comment, could be anything
-                            );
+    'executiveScriptName',              mfilename, ...              % name of the executive script (this file)
+    'radiometerObj',                    radiometerOBJ, ...          % name of the radiometer object
+    'screenToCalibrate',                2, ...                      % second display
+    'desiredScreenSizePixel',           [1920 1080], ...            % width and height of display to be calibrated
+    'desiredRefreshRate',               60, ...                     % refresh rate in Hz
+    'displayPrimariesNum',              3, ...                      % i.e., R,G,B guns
+    'displayDeviceType',                'monitor', ...  
+    'displayDeviceName',                'NicolasViewSonic', ...     % a name for the display, could be anything
+    'calibrationFile',                  'ViewSonicProbe', ...       % name of file on which the calibration data will be saved
+     'comment',                          'Office ViewSonic' ...      % a comment, could be anything
+  );
 ~~~ 
 
 See comments within the `OOC_calibrateMonitor.m` file for more information.
