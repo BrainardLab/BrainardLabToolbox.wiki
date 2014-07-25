@@ -32,6 +32,7 @@ Point your browser at https://developer.apple.com/downloads/index.action?name=Xc
 * Click on the 'Installation Schemes' icon. Select one of the available schemes. The 'basic' scheme requires no SVN credentials and is enough for most outside users.
 * Finally, to start the installation process click on the 'play' button (triangle) far right. If you are in One-Shot installation mode, you will need to press the 'play' button to move to the next step. Otherwise, the installation will proceed automatically. The progress will be indicated by bar at the bottom.
 * When the installation is complete, a drop sheet will appear with a log of the installation.
+
 ========
 
 ### 3. Post-installation process
