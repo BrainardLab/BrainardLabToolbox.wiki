@@ -41,6 +41,7 @@ The **`OOC_analyzeCal.m`** script demonstrates how to use a @CalibratorAnalyzer 
 In Matlab's command window type **`OOC_analyzeCal`**. You will be prompted to enter a calibration file. A default calibration file will be shown between the square brackets. For illustration purposes, hit enter to select this default file. Otherwise, enter a different calibration file. 
 
 A calibration file may contain a number of calibrations, each corresponding to a different calibration date. Select one of them to import. A summary of the imported calibration will be displayed in Matlab's window, as shown below.
+~~~ sh
 > Calibration:
 >   * Computer: nicolas's Manta, 10.9.3
 >   * Screen: 2
@@ -54,6 +55,7 @@ A calibration file may contain a number of calibrations, each corresponding to a
 >   * Comment: Nicolas Office ViewSonic (via new method)
 >   * Calibrated device has 3 primaries
 >   * Gamma fit type crtPolyLinear
+~~~
 
 Next, you will be prompted, whether you want to refit the data. Hit enter to continue with the data as they were fitted during the calibration phase, or enter 1 to refit the data. In the latter case, you will be prompted to enter different data fitting parameters. Next, the calibration data will are displayed in three multi-panel figure groups. 
 
