@@ -30,16 +30,14 @@ Point your browser at https://developer.apple.com/downloads/index.action?name=Xc
 * Click on the 'Root Directory' icon. In the pop-up window, navigate to '/Users/Shared'. In '/Users/Shared', create a New Folder, named 'Matlab', then Click on 'Open'. This will select '/Users/Shared/Matlab' as the root directory under which all repositories will be located.
 * Click on the 'User Credentials' icon. If you have an SVN account in the Brainard Lab SV server, enter your credentials here. Otherwise, enter 'test' for both username and password. In the latter case you will only be able to download the 'basic' installation scheme.
 * Click on the 'Installation Schemes' icon. Select one of the available schemes. The 'basic' scheme requires no SVN credentials and is enough for most outside users.
-* Finally, to start the installation process click on the 'play' button (triangle) far right. The progress will be indicated by bar at the bottom.
+* Finally, to start the installation process click on the 'play' button (triangle) far right. If you are in One-Shot installation mode, you will need to press the 'play' button to move to the next step. Otherwise, the installation will proceed automatically. The progress will be indicated by bar at the bottom.
 * When the installation is complete, a drop sheet will appear with a log of the installation.
 ========
 
-**D. Recompile the mgl library for your system.**
+### 3. Post-installation process
+** 3a. Recompile the mgl library.**
 
-details to follow
-
-=======
-
-**E. Download and Install MacPorts**
+** 3b. Install ghostscript **
+Download and install MacTex from http://mirror.ctan.org/systems/mac/mactex/MacTeX.pkg
 
 sudo port install ghostscript (for saving figures) 
