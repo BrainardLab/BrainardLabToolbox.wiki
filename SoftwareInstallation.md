@@ -2,7 +2,7 @@
 
 The easiest way to download and deploy the various Brainard Lab Toolboxes on a Mac OSX system is to use our  installer app (see below). 
 
-### Requirements
+### 1. Requirements
 
 The recommended minimal system configuration is:
 
@@ -24,12 +24,10 @@ Different versions of SVN can be downloaded from: http://www.wandisco.com/subver
 
 Point your browser at https://developer.apple.com/downloads/index.action?name=Xcode . If you are not an Apple Developer (shame on you!), you can register at the above URL. Then sign in, find the appropriate xCode version (see above), download the package and install it.
 
-========
+### 2. Installation process
 
-**C. Run the BrainardLabToolboxSuiteInstaller app**
-
-details to follow
-
+* Double click on the downloaded BrainardLabToolboxSuiteInstaller app.
+* Select the Root Directory
 ========
 
 **D. Recompile the mgl library for your system.**
