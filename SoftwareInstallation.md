@@ -14,13 +14,15 @@ The easiest way to download and deploy the various Brainard Lab Toolboxes on a M
 
 Clone https://github.com/DavidBrainard/BrainardLabToolboxSuiteInstaller.git .
 
-**B. Obtaining Subversion 1.8.10+**
-
-Different versions of SVN can be downloaded from: http://www.wandisco.com/subversion/download/archive#osx. Find the appropriate, Subversion-1.7.10 or greater (Client-only) version for your OSX system.
-
-**C. Obtaining xCode**
+**B. Obtaining xCode**
 
 Point your browser at https://developer.apple.com/downloads/index.action?name=Xcode . If you are not an Apple developer (shame on you!), you can register at the above URL. Then sign in, find the xCode version for your system (see requirements, above), download the package and install it. After xCode is installed, launch it, to let the post-installation configuration finish up, then close the app.
+
+**C. Obtain Subversion 1.7.10+**
+
+Different versions of SVN can be downloaded from: http://www.wandisco.com/subversion/download/archive#osx. Find the appropriate, Subversion-1.7.10 or greater (Client-only) version for your OSX system. Install the downloaded package.
+
+
 
 ### 2. Installation process
 
