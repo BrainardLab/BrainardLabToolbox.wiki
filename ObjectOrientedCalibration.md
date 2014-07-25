@@ -62,7 +62,7 @@ calibratorOBJ.options = CalibratorOptions( ...
 
 The `OOC_calibrateMonitor.m` script represents a skeleton. Your should modify the various options according to the specs of the display you are calibrating.
 
-** Calibrating **
+** Calibrating**
 
 After the calibration script is customized, connect the radiometer to the host computer via a USB cable. In Matlab's command window type
 ~~~sh
