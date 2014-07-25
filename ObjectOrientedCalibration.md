@@ -25,7 +25,7 @@ If the radiometric device is not detected, you will see something like the follo
 > No devices found. Make sure that your radiometer is plugged in.
 ~~~ 
 
-If you do get this message, make sure that your device is connected and turned ON, and that the Keyspan USB drivers have been installed on your system. The driver is located in the '/Users/Shared/Matlab/BrainardLabToolbox/OOCalibrationToolbox/KeySpanUSBSerialDriver'  folder. After installing the driver, make sure you reboot you computer.
+If you do get this message, make sure that your device is connected and turned ON, and that the Keyspan USB drivers have been installed on your system. The driver is located in the > /Users/Shared/Matlab/BrainardLabToolbox/OOCalibrationToolbox/KeySpanUSBSerialDriver  folder. After installing the driver, make sure you reboot you computer.
 
 If your radiometer device is detected you will see the following:
 ~~~sh
