@@ -19,7 +19,7 @@ Begin by connecting the radiometer to the host computer via a USB cable. In Matl
 **`OOC_calibrateMonitor`**. If the radiometric device is not detected, you will see something like this in red.
 > No devices found. Make sure that your radiometer is plugged in.
 
-If you do get this message, make sure that your device is connected and turned ON, and that the Keyspan USB drivers have been installed on your system.
+If you do get this message, make sure that your device is connected and turned ON, and that the Keyspan USB drivers have been installed on your system. The driver is located in the '' folder. After installing the driver, make sure you reboot you computer.
 
 If your radiometer device is detected you will see something like this:
 * Ports found:
