@@ -17,6 +17,7 @@ The **`OOC_calibrateMonitor.m`** script demonstrates how to use a **`@PR650dev`*
 
 Begin by connecting the radiometer to the host computer via a USB cable. In Matlab's command window type
 **`OOC_calibrateMonitor`**. If the radiometric device is not detected, you will see something like this in red.
+
 > No devices found. Make sure that your radiometer is plugged in.
 
 If you do get this message, make sure that your device is connected and turned ON, and that the Keyspan USB drivers have been installed on your system. The driver is located in the '' folder. After installing the driver, make sure you reboot you computer.
