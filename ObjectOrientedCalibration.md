@@ -25,7 +25,7 @@ If the radiometric device is not detected, you will see something like the follo
 > No devices found. Make sure that your radiometer is plugged in.
 ~~~ 
 
-If you do get this message, make sure that your device is connected and turned ON, and that the Keyspan USB drivers have been installed on your system. The driver is located in the > /Users/Shared/Matlab/BrainardLabToolbox/OOCalibrationToolbox/KeySpanUSBSerialDriver  folder. After installing the driver, make sure you reboot you computer.
+If you do get this message, make sure that your device is connected and turned ON, and that the Keyspan USB drivers have been installed on your system. The driver is located in the `/Users/Shared/Matlab/BrainardLabToolbox/OOCalibrationToolbox/KeySpanUSBSerialDriver` folder. After installing the driver, make sure you reboot you computer.
 
 If your radiometer device is detected you will see the following:
 ~~~sh
@@ -50,19 +50,19 @@ You will be prompted to enter a calibration file. A default calibration file wil
 
 A calibration file may contain a number of calibrations, each corresponding to a different calibration date. Select one of them to import. A summary of the imported calibration will be displayed in Matlab's window, as shown below.
 ~~~ sh
-> Calibration:
->   * Computer: nicolas's Manta, 10.9.3
->   * Screen: 2
->   * Monitor: NicolasViewSonic
->   * Video driver: object-oriented calibration
->   * Dac size: 8
->   * Frame rate: 60 hz
->   * Calibration performed by: NPC
->   * Calibration performed on 06-Jun-2014  3:51:37 PM
->   * Calibration program: OOC_calibrateMonitor
->   * Comment: Nicolas Office ViewSonic (via new method)
->   * Calibrated device has 3 primaries
->   * Gamma fit type crtPolyLinear
+Calibration:
+   * Computer: nicolas's Manta, 10.9.3
+   * Screen: 2
+   * Monitor: NicolasViewSonic
+   * Video driver: object-oriented calibration
+   * Dac size: 8
+   * Frame rate: 60 hz
+   * Calibration performed by: NPC
+   * Calibration performed on 06-Jun-2014  3:51:37 PM
+   * Calibration program: OOC_calibrateMonitor
+   * Comment: Nicolas Office ViewSonic (via new method)
+   * Calibrated device has 3 primaries
+   * Gamma fit type crtPolyLinear
 ~~~
 
 Next, you will be prompted, whether you want to refit the data. Hit enter to continue with the data as they were fitted during the calibration phase, or enter 1 to refit the data. In the latter case, you will be prompted to enter different data fitting parameters. Next, the calibration data will are displayed in three multi-panel figure groups. 
