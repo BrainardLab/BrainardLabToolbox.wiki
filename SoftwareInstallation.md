@@ -36,9 +36,9 @@ Point your browser at https://developer.apple.com/downloads/index.action?name=Xc
 ========
 
 ### 3. Post-installation process
-** 3a. Recompile the mgl library.**
 
-** 3b. Install ghostscript **
+**A. Compile the mgl library**
+
+**B. Install ghostscript**
+
 Download and install MacTex from http://mirror.ctan.org/systems/mac/mactex/MacTeX.pkg
-
-sudo port install ghostscript (for saving figures) 
