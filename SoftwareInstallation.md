@@ -16,7 +16,7 @@ Clone https://github.com/DavidBrainard/BrainardLabToolboxSuiteInstaller.git .
 
 **B. Obtaining Subversion 1.8.10+**
 
-Different versions of SVN can be downloaded from: http://www.wandisco.com/subversion/download/archive#osx. Select the appropriate, for your OSX version, Subversion-1.7.10 or greater (Client-only version).
+Different versions of SVN can be downloaded from: http://www.wandisco.com/subversion/download/archive#osx. Find the appropriate, Subversion-1.7.10 or greater (Client-only) version for your OSX system.
 
 **C. Obtaining xCode**
 
