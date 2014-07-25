@@ -20,8 +20,7 @@ Point your browser at https://developer.apple.com/downloads/index.action?name=Xc
 
 **C. Obtain Subversion 1.7.10+**
 
-Different versions of SVN can be downloaded from: http://www.wandisco.com/subversion/download/archive#osx. Find the appropriate, Subversion-1.7.10 or greater (Client-only) version for your OSX system. Install the downloaded package.
-
+Different versions of SVN can be downloaded from: http://www.wandisco.com/subversion/download/archive#osx. Find the appropriate, Subversion-1.7.10 or greater (Client-only) package that is appropriate for your OSX system. Install the downloaded package.
 
 
 ### 2. Installation process
