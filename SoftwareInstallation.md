@@ -10,17 +10,17 @@ The easiest way to download and deploy the various Brainard Lab Toolboxes on a M
 
 ### 1. Pre-installation steps
 
-**A. Obtaining the BrainardLabToolboxSuiteInstaller app**
-
-Clone https://github.com/DavidBrainard/BrainardLabToolboxSuiteInstaller.git .
-
-**B. Obtaining xCode**
+**A. Obtaining xCode**
 
 Point your browser at https://developer.apple.com/downloads/index.action?name=Xcode . If you are not an Apple developer (shame on you!), you can register at the above URL. Then sign in, find the xCode version for your system (see requirements, above), download the package and install it. After xCode is installed, launch it, to let the post-installation configuration finish up, then close the app.
 
-**C. Obtain Subversion 1.7.10+**
+**B. Obtain Subversion 1.7.10+**
 
 Different versions of SVN can be downloaded from: http://www.wandisco.com/subversion/download/archive#osx. Find the appropriate, Subversion-1.7.10 or greater (Client-only) package that is appropriate for your OSX system. Install the downloaded package.
+
+**C. Obtaining the BrainardLabToolboxSuiteInstaller app**
+
+The binary of the installer app can be obtained by cloning the BrainardLabToolboxSuiteInstaller git repository at https://github.com/DavidBrainard/BrainardLabToolboxSuiteInstaller.git .
 
 
 ### 2. Installation process
