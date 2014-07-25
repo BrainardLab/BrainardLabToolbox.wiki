@@ -26,8 +26,12 @@ Point your browser at https://developer.apple.com/downloads/index.action?name=Xc
 
 ### 2. Installation process
 
-* Double click on the downloaded BrainardLabToolboxSuiteInstaller app.
-* Select the Root Directory
+* Launch the BrainardLabToolboxSuiteInstaller app by double clicking on its icon.
+* Click on the 'Root Directory' icon. In the pop-up window, navigate to '/Users/Shared'. In '/Users/Shared', create a New Folder, named 'Matlab', then Click on 'Open'. This will select '/Users/Shared/Matlab' as the root directory under which all repositories will be located.
+* Click on the 'User Credentials' icon. If you have an SVN account in the Brainard Lab SV server, enter your credentials here. Otherwise, enter 'test' for both username and password. In the latter case you will only be able to download the 'basic' installation scheme.
+* Click on the 'Installation Schemes' icon. Select one of the available schemes. The 'basic' scheme requires no SVN credentials and is enough for most outside users.
+* Finally, to start the installation process click on the 'play' button (triangle) far right. The progress will be indicated by bar at the bottom.
+* When the installation is complete, a drop sheet will appear with a log of the installation.
 ========
 
 **D. Recompile the mgl library for your system.**
