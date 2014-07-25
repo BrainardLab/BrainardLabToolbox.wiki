@@ -22,7 +22,7 @@ Different versions of SVN can be downloaded from: http://www.wandisco.com/subver
 
 **C. Obtaining xCode**
 
-Point your browser at https://developer.apple.com/downloads/index.action?name=Xcode . If you are not an Apple Developer (shame on you!), you can register at the above URL. Then sign in, find the appropriate xCode version (see above), download the package and install it.
+Point your browser at https://developer.apple.com/downloads/index.action?name=Xcode . If you are not an Apple developer (shame on you!), you can register at the above URL. Then sign in, find the appropriate xCode version (see above), download the package and install it.
 
 ### 2. Installation process
 
