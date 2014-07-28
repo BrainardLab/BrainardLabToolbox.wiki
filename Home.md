@@ -1,4 +1,4 @@
-#Welcome to the [[Brainard-Lab-Toolbox]] wiki.
+#Welcome to the Brainard Lab Toolbox wiki.
 
 This is the gitHub repository for the Brainard Lab's Matlab toolbox.  This is a collection of routines we find useful.  Many we wrote.  Others we obtained.  We are putting them here so that our collaborators and others who might want to use them have easy access.  Documentation for some of the routines may appear eventually, but we're making no promises.
 
