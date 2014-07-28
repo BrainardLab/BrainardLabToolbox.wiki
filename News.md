@@ -1,4 +1,3 @@
-### News
 | | |
 | --- | --- |
 | July 20, 2014. | Classes-Dev imported from the SVN server as Classes |
