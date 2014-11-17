@@ -168,7 +168,5 @@ You can save any of the displayed figures by pressing the corresponding Export b
 
 
 ### D. Using calibration files
-A short tutorial on how to use calibration files in order to present linearized stimuli is [here]( (https://davidbrainard.github.io/BrainardLabToolbox/Tutorials/Calibration/Linearization/LinearizationTutorial.html)
+A short tutorial on how to use calibration files in order to present linearized stimuli is [here] (https://davidbrainard.github.io/BrainardLabToolbox/Tutorials/Calibration/Linearization/LinearizationTutorial.html)
 
-## Calibration Tutorials
-* [Linearization tutorial](https://davidbrainard.github.io/BrainardLabToolbox/Tutorials/Calibration/Linearization/LinearizationTutorial.html) - Tutorial on how to access data in calibration files via @CalStruct objects and how to generate stimuli with a linerized gamma using the BrainardLab version of PsychCal routines.
