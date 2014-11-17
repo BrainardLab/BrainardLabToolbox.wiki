@@ -168,10 +168,4 @@ You can save any of the displayed figures by pressing the corresponding Export b
 
 
 ### D. Using calibration files
-A short tutorial on how to use calibration files in order to present linearized stimuli is [ here]( http://isetbio.github.io/isetbio/validationdocs/PTB_vs_ISETBIO/PTB_vs_ISETBIO_Irradiance_HTML/PTB_vs_ISETBIO_Irradiance.html) -    Validate ISETBIO-based irradiance computations by comparing to PTB-based irradiance computations. 
-
-or [here] (https://davidbrainard.github.io/BrainardLabToolbox/Tutorials/Calibration/html/Linearization.html) - Linearization Tutorial 
-
-or [index (https://davidbrainard.github.io/BrainardLabToolbox/Tutorials/Calibration/Linearization/html/LinearizationTutorial.html) - 
-
-(http://davidbrainard.github.io/ColorBookListings/cbOpticsImage/cbPinholeOpticsBlur/cbPinholeOpticsBlur.html) 
+A short tutorial on how to use calibration files in order to present linearized stimuli is [ here]( (https://davidbrainard.github.io/BrainardLabToolbox/Tutorials/Calibration/Linearization/LinearizationTutorial.html)
