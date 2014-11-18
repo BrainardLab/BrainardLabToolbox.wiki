@@ -12,7 +12,7 @@ The routines we wrote are provided under the MIT license.  In cases where we hav
 | --- | --- |
 | [[SoftwareInstallation]] | How to install our software on machines running Mac OSX |
 | [[ObjectOrientedCalibration]] | How to calibrate a display device using our new object-oriented calibration code|
-| [[Tutorials]] | Various tutorials related to the BrainardLabToolbox|
+| [Tutorials] | Various tutorials related to the BrainardLabToolbox|
 
 ### Calibration Tutorials
 * [Linearization tutorial](https://davidbrainard.github.io/BrainardLabToolbox/Tutorials/Calibration/Linearization/LinearizationTutorial.html) - Tutorial on how to access data in calibration files via @CalStruct objects and how to generate stimuli with a linerized gamma using the BrainardLab version of PsychCal routines.
