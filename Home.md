@@ -13,3 +13,4 @@ The routines we wrote are provided under the MIT license.  In cases where we hav
 | [[SoftwareInstallation]] | How to install our software on machines running Mac OSX |
 | [[ObjectOrientedCalibration]] | How to calibrate a display device using our new object-oriented calibration code|
 | [Tutorials](https://github.com/DavidBrainard/BrainardLabToolbox/wiki/Tutorials) | Various tutorials related to the BrainardLabToolbox|
+| [StereoRigDesigner](https://github.com/DavidBrainard/BrainardLabToolbox/wiki/StereoRigDesigner) | Documentation related to the StereoRigDesigner app|
