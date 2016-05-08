@@ -188,21 +188,21 @@ stereoView.shutdown;
 The hardware for achieving the projection of left and right eye views consists of two panel displays and two first surface mirrors. The two display panels present the captured left and right eye views of the scene (stereo image pair). Each display panel is paired with a corresponding mirror which is used to reflect the display image into the corresponding eye of the subject. Figure 1A illustrates this operation for the left eye.
 
 <figure>
-  <img src="https://github.com/npcottaris/StereoRigToolbox/wiki/Figures/StereoRigLeftFrustumRealOnly.png">
+  <img src="https://github.com/DavidBrainard/BrainardLabToolbox/wiki/StereoRigDesignerFigures/StereoRigLeftFrustumRealOnly.png">
   <figcaption><p><b>Figure 1A. </b><i> Stereoscopic rig apparatus with the left frustum path outlined. The orange square on the left monitor represents the left component of the stereo image pair for a hypothetical scene. It's image projection onto the mirror surface is reflected onto the subject's left retina. This view frustum is depicted in orange in Figure 1A. </i></p></figcaption>
 </figure>
 
 Tracing the real rays that emerge from the mirror backwards to a perceived point of origin on the vergence plane, yields the perceived (virtual) image of the corresponding stereo component (Figure 1B).
 
 <figure>
-  <img src="https://github.com/npcottaris/StereoRigToolbox/wiki/Figures/StereoRigLeftFrustumRealAndVirtual.png">
+  <img src="https://github.com/DavidBrainard/BrainardLabToolbox/wiki/StereoRigDesignerFigures/StereoRigLeftFrustumRealAndVirtual.png">
   <figcaption><p><b>Figure 1B. </b><i> Formation of the virtual image of the left stereo component on the mergence plane. The virtual image is represented by the red rectangle on the gray vergence plane in the back.</i></p></figcaption>
 </figure>
 
 Figure 2A depicts the view frusta for the left and right virtual images, depicted by red and blue rectangles, respectively. These images are sampled by stereo disparity tuned neurons in the visual cortex which initiate perception of the original 3D scene.
 
 <figure>
-  <img src="https://github.com/npcottaris/StereoRigToolbox/wiki/Figures/StereoRigBothFrusta.png">
+  <img src="https://github.com/DavidBrainard/BrainardLabToolbox/wiki/StereoRigDesignerFigures/StereoRigBothFrusta.png">
   <figcaption><p><b>Figure 1C. </b><i> View frusta for left and right virtual images.</i></p></figcaption>
 </figure>
 
@@ -233,7 +233,7 @@ The information computed by the app is:
 
 Various menu-driven visualization options can be selected and the app can save graphic outputs of the computed rig configurations in PDF and PNG formats. Figure 2 depicts an instance of the app's GUI.
 <figure>
-  <img src="https://github.com/npcottaris/StereoRigToolbox/wiki/Figures/StereoRigBothFrustaWithEnclosingRoomAndControls.png">
+  <img src="https://github.com/DavidBrainard/BrainardLabToolbox/wiki/StereoRigDesignerFigures/StereoRigBothFrustaWithEnclosingRoomAndControls.png">
   <figcaption><p><b>Figure 2 </b><i> GUI of the Stereo Rig Designer Matlab app. Several input parameters can be entered in the left side input fields. The computed 3D positions and rotation of the key components are displayed in the output fields at the top. Various viewing conditions can be specified via menu driven options. </i></p></figcaption>
 </figure>
 
@@ -244,17 +244,17 @@ One application of StereoRigDesigner is to easily generate equivalent rig config
 
 The default configuration of the LCD stereo rig in the Brainard lab is depicted in Figure 2.1.1.
 <figure>
-  <img src="https://github.com/npcottaris/StereoRigToolbox/wiki/Figures/StereoRigDefaultConfig.png">
+  <img src="https://github.com/DavidBrainard/BrainardLabToolbox/wiki/StereoRigDesignerFigures/StereoRigDefaultConfig.png">
   <figcaption><p><b>Figure 2.1.1 </b><i> The default stereo rig configuration used in the LCD Stereo rig of the Brainard lab. Viewing distance is 76.4 cm and mirror rotation is 87.6 deg. </i></p></figcaption>
 </figure>
 
 Two equivalent rigs (that would produce identical virtual stimuli) with very different component arrangements can be seen in Figs 2.1.2 and 2.1.3.
 <figure>
-  <img src="https://github.com/npcottaris/StereoRigToolbox/wiki/Figures/StereoRig_VD50_MirRot40.png">
+  <img src="https://github.com/DavidBrainard/BrainardLabToolbox/wiki/StereoRigDesignerFigures/StereoRig_VD50_MirRot40.png">
   <figcaption><p><b>Figure 2.1.2 </b><i> Stereo rig configuration with a 50 cm viewing distance and a 40 degree mirror rotation. </i></p></figcaption>
 </figure>
 <figure>
-  <img src="https://github.com/npcottaris/StereoRigToolbox/wiki/Figures/StereoRig_VD100_MirRot60.png">
+  <img src="https://github.com/DavidBrainard/BrainardLabToolbox/wiki/StereoRigDesignerFigures/StereoRig_VD100_MirRot60.png">
   <figcaption><p><b>Figure 2.1.3 </b><i> Stereo rig configuration with a 100 cm viewing distance and a 60 degree mirror rotation. </i></p></figcaption>
 </figure>
 
@@ -264,14 +264,14 @@ A second application of StereoRigDesigner is to determine the minimal dimensions
 Figure 2.2.1 depicts the rig configuration required to project 42 (W) x35 (H) stimuli when the mirror assembly is located 10 cm from the eye nodal point. The minimal mirror dimensions are 13 (W) x 9.6 (H) cm.
 
 <figure>
-  <img src="https://github.com/npcottaris/StereoRigToolbox/wiki/Figures/StereoRigNodalDistance10_OptMirrorWidth13_Height096.png">
+  <img src="https://github.com/DavidBrainard/BrainardLabToolbox/wiki/StereoRigDesignerFigures/StereoRigNodalDistance10_OptMirrorWidth13_Height096.png">
   <figcaption><p><b>Figure 2.2.1 </b><i> Determining minimal mirror dimensions for projection of 42 (W) x35 (H) cm stimuli: nodal-mirror distance = 10 cm. </i></p></figcaption>
 </figure>
 
 Figure 2.2.2 depicts the rig configuration required to project 42 (W) x35 (H) stimuli when the mirror assembly is located 5 cm from the eye nodal point. In this configuration, the required mirrors can be quite a bit smaller, 8 (W) x 6.3 (H) cm. Also note that the mirrors are not abutting any more.
 
 <figure>
-  <img src="https://github.com/npcottaris/StereoRigToolbox/wiki/Figures/StereoRigNodalDistance5_OptMirrorWidth8_Height063.png">
+  <img src="https://github.com/DavidBrainard/BrainardLabToolbox/wiki/StereoRigDesignerFigures/StereoRigNodalDistance5_OptMirrorWidth8_Height063.png">
   <figcaption><p><b>Figure 2.2.2 </b><i> Determining minimal mirror dimensions for projection of 42 (W) x35 (H) cm stimuli: nodal-mirror distance = 5 cm. </i></p></figcaption>
 </figure>
 
@@ -285,17 +285,17 @@ It must be noted that this aperture is not a real component. Its optimal size de
 For a 30 (W) x 20 (H) cm scene with a 10 cm depth, the maximal aperture is 19.7 (W) by 17.4 cm (H), as seen in Figure 2.3.1. If the scene's depth increases to 20 cm, the maximal aperture is 15.7 (W) x 14.8 (H) cm (Figure 2.3.2), and when the scene depth increases to 40 cm, the maximal aperture is 7.9 (W) x 9.5 (H), as seen in Figure 2.3.3. We see, therefore, that as scene depth changes, the maximal viewing aperture changes not only in its size, but also its aspect ratio, something that might not have been immediately evident.
 
 <figure>
-  <img src="https://github.com/npcottaris/StereoRigToolbox/wiki/Figures/StereoRig_ApertureFor10cmSceneDepth.png">
+  <img src="https://github.com/DavidBrainard/BrainardLabToolbox/wiki/StereoRigDesignerFigures/StereoRig_ApertureFor10cmSceneDepth.png">
   <figcaption><p><b>Figure 2.3.1 </b><i> Determining the maximal viewing aperture for a 30 (W) x 20 (H) scene with a 10 cm depth range. The gray semitransparent box represents the enclosing room that could be specified during the scene geometry specification phase. The white dotted rectangle represents the viewing aperture. </i></p></figcaption>
 </figure>
 
 
 <figure>
-  <img src="https://github.com/npcottaris/StereoRigToolbox/wiki/Figures/StereoRig_ApertureFor20cmSceneDepth.png">
+  <img src="https://github.com/DavidBrainard/BrainardLabToolbox/wiki/StereoRigDesignerFigures/StereoRig_ApertureFor20cmSceneDepth.png">
   <figcaption><p><b>Figure 2.3.2 </b><i> Determining the maximal viewing aperture for a 30 (W) x 20 (H) scene with a 20 cm depth range. Note that the aperture is smaller.</i></p></figcaption>
 </figure>
 
 <figure>
-  <img src="https://github.com/npcottaris/StereoRigToolbox/wiki/Figures/StereoRig_ApertureFor40cmSceneDepth.png">
+  <img src="https://github.com/DavidBrainard/BrainardLabToolbox/wiki/StereoRigDesignerFigures/StereoRig_ApertureFor40cmSceneDepth.png">
   <figcaption><p><b>Figure 2.3.2 </b><i> Determining the maximal viewing aperture for a 30 (W) x 20 (H) scene with a 40 cm depth range. Note that the aperture is even smaller.</i></p></figcaption>
 </figure>
